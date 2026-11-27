@@ -2,9 +2,9 @@
 sidebar: sidebar 
 permalink: create-link.html 
 keywords: connect, connection, link, lambda link, associate link, create link, authenticate link 
-summary: NetApp Workload Factory 계정과 하나 이상의 FSx for ONTAP 파일 시스템 간에 신뢰 관계 및 연결을 제공하는 링크를 생성하고 관리할 수 있습니다. 
+summary: Lambda 링크를 생성하고, FSx for ONTAP 파일 시스템과 연결한 다음, 링크를 인증하여 고급 ONTAP 관리를 위한 Workload Factory 계정을 연결합니다. 
 ---
-= Lambda 링크를 사용하여 FSx for ONTAP 파일 시스템에 연결합니다.
+= Lambda 링크를 사용하여 Workload Factory를 FSx for ONTAP에 연결합니다.
 :allow-uri-read: 
 :icons: font
 :imagesdir: ./media/
@@ -20,7 +20,7 @@ link:links-overview.html["링크에 대해 자세히 알아보기"].
 
 FSx for ONTAP 파일 시스템을 정의할 때 계정에 링크를 생성할 수 있습니다. 이 링크는 해당 파일 시스템에 사용되며, 다른 FSx for ONTAP 파일 시스템에서도 사용할 수 있습니다. 또한 나중에 파일 시스템에 링크를 연결할 수도 있습니다.
 
-링크에는 인증이 필요합니다. Workload Factory 자격 증명 서비스에 저장된 자격 증명 또는 AWS Secrets Manager에 저장된 자격 증명을 사용하여 링크를 인증할 수 있습니다. 링크당 하나의 인증 방법만 지원됩니다. 예를 들어 AWS Secrets Manager를 사용한 링크 인증을 선택한 경우 나중에 인증 방법을 변경할 수 없습니다.
+링크에는 인증이 필요합니다. Workload Factory 자격 증명 서비스 또는 AWS Secrets Manager에 저장된 자격 증명을 사용하여 링크를 인증할 수 있습니다. 링크당 하나의 인증 방법만 지원됩니다. 예를 들어 AWS Secrets Manager로 링크 인증을 선택한 경우 나중에 인증 방법을 변경할 수 없습니다.
 
 
 NOTE: 콘솔 에이전트를 사용할 때는 AWS Secrets Manager가 지원되지 않습니다.
@@ -32,15 +32,15 @@ NOTE: 콘솔 에이전트를 사용할 때는 AWS Secrets Manager가 지원되�
 
 새 링크를 연결하는 작업에는 링크 생성 및 연결이 포함됩니다.
 
-이 워크플로에서 링크를 생성하는 방법은 자동 또는 수동 두 가지가 있습니다. AWS GovCloud 계정이 있는 경우 새 링크는 수동으로 생성해야 합니다.
+이 워크플로에서 링크를 자동으로 또는 수동으로 생성할 수 있습니다. AWS GovCloud 계정이 있는 경우 새 링크를 수동으로 생성해야 합니다.
 
-* 자동으로: Workload Factory를 통해 자동 등록되는 링크를 생성합니다. 자동으로 생성된 링크에는 Workload Factory 자동화를 위한 토큰이 필요하며, CloudFormation 코드는 수명이 짧습니다. 최대 6시간 동안만 사용할 수 있습니다.
-* 수동: Codebox의 CloudFormation 또는 Terraform을 사용하여 수동 등록 방식으로 링크를 생성합니다. 생성된 코드는 영구 저장되므로 작업을 완료하는 데 더 많은 시간을 확보할 수 있습니다. 이는 링크 생성에 필요한 권한을 먼저 부여해야 하는 보안팀과 DevOps 등 다양한 팀과 협업할 때 유용합니다.
+* 자동으로: Workload Factory를 통해 자동 등록되는 링크를 생성합니다. 자동으로 생성된 링크에는 Workload Factory 자동화를 위한 토큰이 필요합니다. CloudFormation 코드는 수명이 짧으며 최대 6시간 동안 유효합니다.
+* 수동: Codebox에서 CloudFormation 또는 Terraform을 사용하여 수동 등록으로 링크를 생성합니다. 코드가 유지되어 작업을 완료하는 데 더 많은 시간을 확보할 수 있습니다. 이 옵션은 링크 생성을 완료하는 데 필요한 권한을 먼저 부여해야 할 수 있는 Security 및 DevOps 등과 같은 팀과 작업할 때 유용합니다.
 
 
 .시작하기 전에
-* 어떤 링크 생성 옵션을 사용할지 고려해야 합니다.
-* Workload Factory에서 FSx for ONTAP 파일 시스템이 최소 하나 이상 있어야 합니다. FSx for ONTAP 파일 시스템을 검색하려면 FSx for ONTAP 인스턴스에 대한 권한과 스토리지 관리에 대한 _보기, 계획 및 분석_ 권한이 있는 link:https://docs.netapp.com/us-en/workload-setup-admin/add-credentials.html#overview["Workload Factory에 자격 증명 추가"^] AWS 계정이 있어야 합니다.
+* 어떤 링크 생성 옵션을 사용할지 결정하세요.
+* Workload Factory에는 최소 하나 이상의 FSx for ONTAP 파일 시스템이 필요합니다. FSx for ONTAP 파일 시스템을 탐색하려면 FSx for ONTAP 인스턴스에 대한 권한이 있는 AWS 계정과 스토리지 관리에 대한 _보기, 계획 및 분석_ 권한이 있는 link:https://docs.netapp.com/us-en/workload-setup-admin/add-credentials.html#overview["Workload Factory에 자격 증명 추가"^]가 있어야 합니다.
 * 링크 연결을 위해 FSx for ONTAP 파일 시스템과 연결된 보안 그룹에서 다음 포트가 열려 있어야 합니다.
 +
 ** Workload Factory 콘솔의 경우: 포트 443(HTTPS)
@@ -164,13 +164,13 @@ CloudFormation 템플릿은 Lambda를 시작할 때 세 가지 권한을 부여�
 +
 이벤트 페이지에서 링크 생성 상태를 확인할 수 있습니다. 이 과정은 5분 이내로 완료됩니다.
 
-. Workload Factory 인터페이스로 돌아가면 링크가 FSx for ONTAP 파일 시스템과 연결되어 있는 것을 확인할 수 있습니다.
+. Workload Factory 인터페이스로 돌아갑니다. 이 링크는 FSx for ONTAP 파일 시스템과 연결되어 있습니다.
 
 
 --
 .수동으로 생성
 --
-Codebox에서 제공하는 두 가지 IaC(Infrastructure-as-Code) 툴인 CloudFormation 또는 Terraform을 사용하여 링크를 생성할 수 있습니다. 이 옵션을 사용하면 AWS CloudFormation에서 링크의 ARN을 추출하여 여기에 보고합니다. Workload Factory가 수동으로 링크를 등록합니다.
+Codebox의 두 가지 IaC(Infrastructure-as-Code) 툴인 CloudFormation 또는 Terraform을 사용하여 링크를 생성할 수 있습니다. AWS CloudFormation에서 링크의 ARN을 추출하여 Workload Factory 콘솔에 입력합니다. Workload Factory가 수동으로 링크를 등록합니다.
 
 .단계
 . 다음 중 하나를 사용하여 로그인하세요link:https://docs.netapp.com/us-en/workload-setup-admin/console-experiences.html["콘솔 환경"^].
@@ -209,7 +209,7 @@ Codebox에서 제공하는 두 가지 IaC(Infrastructure-as-Code) 툴인 CloudFo
 
 
 .. *태그*: 선택적으로, 이 링크와 연결할 태그를 추가하여 리소스를 더 쉽게 분류할 수 있습니다. 예를 들어, 이 링크가 FSx for ONTAP 파일 시스템에 사용된다는 것을 나타내는 태그를 추가할 수 있습니다.
-.. *링크 등록*: 링크 등록 방법에 대한 지침은 CloudFormation 또는 Terraform 중에서 선택하고, 안내에 따라 진행하십시오.
+.. *링크 등록*: CloudFormation 또는 Terraform을 선택한 다음, 안내에 따라 링크를 등록하십시오.
 +
 CloudFormation 템플릿은 Lambda를 시작할 때 세 가지 권한을 부여합니다. Workload Factory는 링크를 사용할 때 이러한 권한을 활용합니다.
 
@@ -246,30 +246,32 @@ Workload Factory는 링크를 FSx for ONTAP 파일 시스템과 연결합니다.
 
 .단계
 . 다음 중 하나를 사용하여 로그인하세요link:https://docs.netapp.com/us-en/workload-setup-admin/console-experiences.html["콘솔 환경"^].
-. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 스토리지, EDA, AI, 데이터베이스, VMware 및 관리와 같은 워크로드를 탐색하는 데 사용됩니다."]를 선택한 다음 *Storage*를 선택합니다.
-. Storage 메뉴에서 *FSx for ONTAP*를 선택합니다.
-. *FSx for ONTAP*에서 링크를 연결할 파일 시스템의 작업 메뉴를 선택한 다음 *링크 연결*을 선택합니다.
-. 연결 링크 페이지에서 *기존 링크 연결*을 선택하고 링크를 선택한 다음 *계속*을 선택합니다.
-. 인증 모드를 선택하십시오.
+. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 스토리지, EDA, AI, 데이터베이스, VMware 및 관리와 같은 워크로드를 탐색하는 데 사용됩니다."]를 선택한 다음 *관리*를 선택하십시오.
+. 관리 메뉴에서 *링크*를 선택합니다.
+. 링크 페이지에서 *링크 생성 및 연결*을 선택합니다.
+. 링크 연결 대화 상자에서 3단계 중 1단계에 대해 다음을 제공하십시오:
 +
-** Workload Factory: 비밀번호를 두 번 입력합니다.
-** AWS Secrets Manager: 비밀 ARN을 입력하십시오.
+** *AWS 계정*: 링크를 연결할 AWS 계정을 선택하세요.
+** *지역*: 링크에 대한 지역을 선택합니다.
+** *VPC*: 링크를 연결할 VPC를 선택하세요.
+** *FSx for ONTAP 파일 시스템*: 링크와 연결할 파일 시스템을 하나 이상 선택하십시오.
+
+
+. 3단계 중 2단계로 이동하려면 *계속*을 선택하세요.
+. 3단계 중 2단계에 대해 다음 정보를 제공하십시오:
 +
-비밀 ARN에 다음 키-값 쌍이 포함되어 있는지 확인하십시오. 단, _filesystemID_는 선택 사항입니다.
+** *기존 링크 연결*을 선택하세요.
+** *링크 이름*: 링크를 선택하세요.
 
+
+. 3단계 중 3단계로 진행하려면 *계속*을 선택하세요.
+. 인증 모드를 선택하십시오. 각 파일 시스템에 대한 인증 모드 세부 정보를 입력하십시오.
 +
-*** filesystemID = FSx_filesystem_id (선택 사항)
-*** user = FSx_user
-*** password = user_password
-+
-
-NOTE: AWS Secrets Manager를 사용한 인증에는 사용자가 필요합니다. 사용자가 지정한 _FSx_user_이거나 FSx for ONTAP 파일 시스템에 생성된 다른 사용자일 수 있습니다. 사용자를 지정하지 않으면 기본 사용자는 `fsxadmin`입니다.
+** *Workload Factory*: 비밀번호를 두 번 입력하세요.
+** *AWS Secrets Manager*: 시크릿 ARN을 입력하십시오.
 
 
-
-
-
-. Apply * 를 선택합니다.
+. *Authenticate*를 선택합니다.
 
 
 .결과

@@ -985,7 +985,6 @@
   <block id="23f4fbebbe0125e9fa4a06e2e7e8b9fc" category="list-text">Workload Factory 콘솔을 사용하여 수행하려는 작업을 정의한 후 Codebox에서 API 코드를 복사합니다.</block>
   <block id="8c308624c961296988a91695046fff26" category="list-text">Workload Factory 콘솔을 사용하여 수행하려는 작업을 정의한 후 Codebox에 AWS CLI를 복사합니다.</block>
   <block id="6e9cd110581bdd8427e1caca1ab0a668" category="list-text">Workload Factory 콘솔을 사용하여 수행하려는 작업을 정의한 후 Codebox에서 Terraform 코드를 다운로드합니다.</block>
-  <block id="8e11dbed1edcb7cf815a9454ba0f0315" category="doc">NetApp Workload Factory 관리 기능의 새로운 기능</block>
   <block id="a41dd7aa7d921f9f0881a705d3679e6c" category="section-title">2025년 10월 6일</block>
   <block id="7fe837fc0a93acdad81da1d440ee3fd2" category="section-title">2025년 10월 5일</block>
   <block id="516a4939962d11e39f0fbf438b454931" category="summary">NetApp Workload Factory에 로그인하고 설정하면 FSx for ONTAP 파일 시스템을 만들고 관리하고, 다른 Workload Factory 기능을 사용할 수 있습니다.</block>
@@ -1319,7 +1318,6 @@
   <block id="2c18ddd8b06b4ef1ba84f543d572dc20" category="cell">월별 비용 보고서</block>
   <block id="e3e28d348f2fd8f74a410b0565f54037" category="cell">FSx for ONTAP 파일 시스템에 대한 계정의 월별 비용 요약으로, 지출 추세, 비정상적인 변경 사항 및 최상의 절감 기회를 보여줍니다.</block>
   <block id="e298f728c751f07eb265d52e8b508cc2" category="cell">비용 보고서</block>
-  <block id="f983e68b5fe658be13decdbe22777f19" category="summary">클라우드 공급자 자격 증명, Codebox 개선 사항 등 Workload Factory 관리 기능의 새로운 기능을 알아보세요.</block>
   <block id="3bb5ae684d139ecc39b584ffe9e6033b" category="paragraph">NetApp Workload Factory 알림 서비스에는 복제 지연에 대한 알림 기능이 포함되어 있습니다.</block>
   <block id="bdd14b3b036670ed34f9ec4d3b52c70c" category="section-title">AWS GovCloud(미국) 계정 지원</block>
   <block id="bc2438830b45cc61abad63e0b037a228" category="paragraph">이제 Workload Factory에서 AWS GovCloud(미국) 계정을 생성할 수 있습니다. 이 계정 유형은 설정 및 운영에 AWS 미국 GovCloud 엔드포인트와 리전만 사용합니다. 자격 증명과 비밀 키는 GovCloud에 유지됩니다. GovCloud(미국) 리전이 지원됩니다.</block>
@@ -1647,22 +1645,14 @@
   <block id="86030a79fe9a63670fc44ac2aa712502" category="doc">NetApp Workload Factory에서 Codebox 자동화에 대해 알아보세요.</block>
   <block id="e730dacf98fdefc31c79fa8f3de18e2b" category="doc">NetApp Workload Factory 용 콘솔 환경</block>
   <block id="78a68b00b0b76cc261abe8e56546683d" category="doc">NetApp Workload Factory에서 사용자 정의 대시보드 만들기</block>
-  <block id="d1b55cbdf6e8ca176a53229f6dc39afc" category="summary">NetApp Workload Factory 계정과 하나 이상의 FSx for ONTAP 파일 시스템 간에 신뢰 관계 및 연결을 제공하는 링크를 생성하고 관리할 수 있습니다.</block>
-  <block id="37b002845528ac0296b86d28bb71e5a5" category="doc">Lambda 링크를 사용하여 FSx for ONTAP 파일 시스템에 연결합니다.</block>
   <block id="5ba5b0aebf03129e0be728e866a2b27b" category="paragraph">고급 ONTAP 관리 작업을 수행하려면 Workload Factory 계정과 하나 이상의 FSx for ONTAP 파일 시스템 간의 연결을 설정해야 합니다.  이 과정에는 새 Lambda 링크와 기존 링크를 연결하고 링크를 인증하는 작업이 포함됩니다.  링크 연결을 통해 Amazon FSx for ONTAP API를 통해 사용할 수 없는 특정 기능을 FSx for ONTAP 파일 시스템에서 직접 모니터링하고 관리할 수 있습니다.</block>
   <block id="95254aef509d2d84e8ee7dd3052d1b61" category="paragraph"><block ref="97608ab403cabf20e3bcac439aacde61" category="inline-link-macro-rx"></block>.</block>
   <block id="eb72702456cb13d975ccfacb15b610d0" category="paragraph">링크는 AWS Lambda를 사용하여 이벤트에 대한 응답으로 코드를 실행하고 해당 코드에 필요한 컴퓨팅 리소스를 자동으로 관리합니다. 사용자가 생성하는 링크는 NetApp 계정의 일부이며 AWS 계정과 연결됩니다.</block>
   <block id="de753f9064c7210624293a7c1d1e13f9" category="paragraph">FSx for ONTAP 파일 시스템을 정의할 때 계정에 링크를 생성할 수 있습니다. 이 링크는 해당 파일 시스템에 사용되며, 다른 FSx for ONTAP 파일 시스템에서도 사용할 수 있습니다. 또한 나중에 파일 시스템에 링크를 연결할 수도 있습니다.</block>
-  <block id="8525c310ff1b921b05db83eb21ea6be7" category="paragraph">링크에는 인증이 필요합니다. Workload Factory 자격 증명 서비스에 저장된 자격 증명 또는 AWS Secrets Manager에 저장된 자격 증명을 사용하여 링크를 인증할 수 있습니다. 링크당 하나의 인증 방법만 지원됩니다. 예를 들어 AWS Secrets Manager를 사용한 링크 인증을 선택한 경우 나중에 인증 방법을 변경할 수 없습니다.</block>
   <block id="6b7123710c1d7db8c41a9ececb7ce5dd" category="admonition">콘솔 에이전트를 사용할 때는 AWS Secrets Manager가 지원되지 않습니다.</block>
   <block id="2c1b9e7969c6e96f38bd871fc9f26ae1" category="section-title">새 링크 연결</block>
   <block id="05a2e668e80fd3ace12e9585ebc06578" category="paragraph">새 링크를 연결하는 작업에는 링크 생성 및 연결이 포함됩니다.</block>
-  <block id="0d9cf45fb23b4088730f72dd43be4a9b" category="paragraph">이 워크플로에서 링크를 생성하는 방법은 자동 또는 수동 두 가지가 있습니다. AWS GovCloud 계정이 있는 경우 새 링크는 수동으로 생성해야 합니다.</block>
-  <block id="fa1694d04e308a581d5d23c44b278491" category="list-text">자동으로: Workload Factory를 통해 자동 등록되는 링크를 생성합니다. 자동으로 생성된 링크에는 Workload Factory 자동화를 위한 토큰이 필요하며, CloudFormation 코드는 수명이 짧습니다. 최대 6시간 동안만 사용할 수 있습니다.</block>
-  <block id="952da3361b1e3ca5daa8c23a39780e18" category="list-text">수동: Codebox의 CloudFormation 또는 Terraform을 사용하여 수동 등록 방식으로 링크를 생성합니다. 생성된 코드는 영구 저장되므로 작업을 완료하는 데 더 많은 시간을 확보할 수 있습니다. 이는 링크 생성에 필요한 권한을 먼저 부여해야 하는 보안팀과 DevOps 등 다양한 팀과 협업할 때 유용합니다.</block>
-  <block id="758ce486f132a2978be7ecfbcd518afa" category="list-text">어떤 링크 생성 옵션을 사용할지 고려해야 합니다.</block>
   <block id="d6305b17d1542122d978c37db15fd5d3" category="inline-link-macro">Workload Factory에 자격 증명 추가</block>
-  <block id="4c4658c6e6bcc607d3d1e8c00d38f9b6" category="list-text">Workload Factory에서 FSx for ONTAP 파일 시스템이 최소 하나 이상 있어야 합니다. FSx for ONTAP 파일 시스템을 검색하려면 FSx for ONTAP 인스턴스에 대한 권한과 스토리지 관리에 대한 _보기, 계획 및 분석_ 권한이 있는 <block ref="a253a365fdf90416889360c06d5b56a2" category="inline-link-macro-rx"></block> AWS 계정이 있어야 합니다.</block>
   <block id="d7a33a9350fbc2bb6f775eabf85866de" category="list-text">링크 연결을 위해 FSx for ONTAP 파일 시스템과 연결된 보안 그룹에서 다음 포트가 열려 있어야 합니다.</block>
   <block id="3b6158401b21fd0fabd6f75b8d9c8c23" category="list-text">Workload Factory 콘솔의 경우: 포트 443(HTTPS)</block>
   <block id="64153de607e9925466a905a664c31502" category="list-text">CloudShell 및 FSx for ONTAP 긴급 관리 시스템(EMS) 이벤트 분석의 경우: 포트 22(SSH)</block>
@@ -1691,33 +1681,21 @@
   <block id="bab25954c067653929b889d687bcb718" category="paragraph">Redirect to CloudFormation 대화 상자가 나타나고 AWS CloudFormation 서비스에서 링크를 생성하는 방법을 설명합니다.</block>
   <block id="c602cdf8533ce956e9f326890f6d8723" category="list-text">AWS 관리 콘솔을 열려면 *계속*을 선택한 다음 이 FSx for ONTAP 파일 시스템의 AWS 계정에 로그인하십시오.</block>
   <block id="4e4d4587b3d4f525dd0bfabd81edb7d7" category="paragraph">CloudFormation 템플릿은 Lambda를 시작할 때 세 가지 권한을 부여합니다. Workload Factory는 링크를 사용할 때 이러한 권한을 활용합니다.</block>
-  <block id="4d4e41a17abafe417449016add2ee0bd" category="list-text">*스택 생성*을 선택한 다음 *계속*을 선택합니다.</block>
   <block id="6f0344b8291b1471c971ba88374dce8a" category="paragraph">이벤트 페이지에서 링크 생성 상태를 확인할 수 있습니다. 이 과정은 5분 이내로 완료됩니다.</block>
-  <block id="7580bfe7832e708a7a254e231956ba42" category="list-text">Workload Factory 인터페이스로 돌아가면 링크가 FSx for ONTAP 파일 시스템과 연결되어 있는 것을 확인할 수 있습니다.</block>
   <block id="a85b3f8e5456d47e8056e0372aeccb2a" category="open-title">수동으로 생성</block>
-  <block id="325013ba9d083d4d579a01c87b58a749" category="paragraph">Codebox에서 제공하는 두 가지 IaC(Infrastructure-as-Code) 툴인 CloudFormation 또는 Terraform을 사용하여 링크를 생성할 수 있습니다. 이 옵션을 사용하면 AWS CloudFormation에서 링크의 ARN을 추출하여 여기에 보고합니다. Workload Factory가 수동으로 링크를 등록합니다.</block>
   <block id="7b8171c19525234afed5066a22d0bdbe" category="list-text">링크 생성 페이지에서 *수동으로 생성*을 선택한 다음 Codebox에서 CloudFormation 또는 Terraform을 선택합니다.</block>
   <block id="bf419e3bcb855d67fd85a99f9a55eb97" category="list-text">세부 정보 및 자격 증명란에 다음 정보를 입력하십시오.</block>
   <block id="d37d952a78337c053485a61317b953df" category="list-text">*AWS Secrets Manager*: GovCloud 계정의 경우 항상 활성화되어 있습니다. 다른 계정의 경우 선택 사항입니다. Workload Factory가 AWS Secrets Manager에서 FSx for ONTAP 액세스 자격 증명을 가져올 수 있도록 합니다.</block>
   <block id="f3a06ea1d47de2a4216fe3fd53364d24" category="list-text">*사용자 제공*: 이 옵션을 선택하면 지정된 Lambda 실행 역할과 연결된 정책을 Lambda 링크에 할당할 수 있습니다. Lambda 권한 정책에는 다음 권한이 필요합니다. 이<block ref="e6b67e3118c0caaf2206ab3d3fba8d67" prefix=" " category="inline-code"></block> 권한은 AWS Secrets Manager를 사용하는 경우에만 필요합니다.</block>
-  <block id="1ca9512c09f6b26312a475fda293b54a" category="list-text">*링크 등록*: 링크 등록 방법에 대한 지침은 CloudFormation 또는 Terraform 중에서 선택하고, 안내에 따라 진행하십시오.</block>
   <block id="1425c9b22ae63851bbaa938ebc0a967d" category="list-text">스택 생성이 완료되면 Workload Factory 콘솔의 텍스트 상자에 Lambda ARN을 붙여넣으십시오. Workload Factory는 FSx for ONTAP 파일 시스템을 기반으로 AWS 계정, 위치 및 보안 그룹을 자동으로 가져옵니다.</block>
   <block id="47dfa5e12270c73140e2f3dc8b32a020" category="paragraph">Workload Factory는 링크를 FSx for ONTAP 파일 시스템과 연결합니다. 고급 ONTAP 작업을 수행할 수 있습니다.</block>
   <block id="48457d7f94975228307244f863f96fee" category="section-title">기존 링크를 FSx for ONTAP 파일 시스템과 연결합니다.</block>
   <block id="0b1685216b81bbd8b7a0d6bb09435f98" category="paragraph">링크를 생성한 후에는 하나 이상의 FSx for ONTAP 파일 시스템과 연결하십시오.</block>
   <block id="757a7ffb20a279d7239febb013141ad5" category="list-text">메뉴 <block ref="d1917ed039a7bd34b3d1373e5ffc5ece" category="inline-image-macro-rx" type="image"></block>를 선택한 다음 *Storage*를 선택합니다.</block>
   <block id="c9183e42d9edf5bc557a95d0fcd830f8" category="list-text">Storage 메뉴에서 *FSx for ONTAP*를 선택합니다.</block>
-  <block id="40be05127ecd2439f7ee7256f055873a" category="list-text">*FSx for ONTAP*에서 링크를 연결할 파일 시스템의 작업 메뉴를 선택한 다음 *링크 연결*을 선택합니다.</block>
-  <block id="447f36846a239be6be0faf7dc1fa0364" category="list-text">연결 링크 페이지에서 *기존 링크 연결*을 선택하고 링크를 선택한 다음 *계속*을 선택합니다.</block>
-  <block id="5b5b11575f2a0c06c832b5cbd1c6dcfe" category="list-text">인증 모드를 선택하십시오.</block>
   <block id="219e99148dae7112d47eedc1f49517ae" category="list-text">Workload Factory: 비밀번호를 두 번 입력합니다.</block>
   <block id="b9000423f3d632810a4d8c3550eb4119" category="list-text">AWS Secrets Manager: 비밀 ARN을 입력하십시오.</block>
-  <block id="64c7a4783273d9e14ea971d0631f7ac8" category="paragraph">비밀 ARN에 다음 키-값 쌍이 포함되어 있는지 확인하십시오. 단, _filesystemID_는 선택 사항입니다.</block>
-  <block id="1023373ba9dff02b999882804d6dc2ef" category="list-text">filesystemID = FSx_filesystem_id (선택 사항)</block>
-  <block id="508e0beab9fc0c907eb4adcaa7a736f7" category="list-text">user = FSx_user</block>
   <block id="db1e2f706f83d7a3a9a03793db05422a" category="list-text">password = user_password</block>
-  <block id="0dcf8b4e3476c0545950d4d61acb625c" category="admonition">AWS Secrets Manager를 사용한 인증에는 사용자가 필요합니다. 사용자가 지정한 _FSx_user_이거나 FSx for ONTAP 파일 시스템에 생성된 다른 사용자일 수 있습니다. 사용자를 지정하지 않으면 기본 사용자는<block ref="679500f227997b45be97e3ca8115c678" prefix=" " category="inline-code"></block>입니다.</block>
-  <block id="3179fc8078925ef0503270fd907af44c" category="paragraph">이 링크는 FSx for ONTAP 파일 시스템과 연결되어 있습니다. 고급 ONTAP 작업을 수행할 수 있습니다.</block>
   <block id="eb3eec333eedf15738e12e55e183cdb7" category="paragraph"><block ref="c7c8a4154bf78f63993b7572e6143221" category="inline-link-macro-rx"></block>.</block>
   <block id="db9a0ca8d6bb6376ddaad7f254b049aa" category="section-title">AWS Secrets Manager 링크 인증 관련 문제 해결</block>
   <block id="642facf67e0ad311eee88b3ab8381590" category="list-text">문제</block>
@@ -1731,25 +1709,13 @@
   <block id="91a73bc4f293d9fc4712c2770316ae08" category="list-text">filesystemID = FSx_filesystem_id</block>
   <block id="316509fcb5a8d1b5e1280f3f64c594f2" category="list-text">username = FSx_user</block>
   <block id="ecc4c534126952c05eb3829106343643" category="list-text">해당 비밀 키에는 파일 시스템 인증에 필요한 유효한 ONTAP 자격 증명이 포함되어 있지 않습니다.</block>
-  <block id="b94462bb135856834e40d9c982dbbc8b" category="paragraph">*해결 방법*: AWS Secrets Manager에서 FSx for ONTAP 파일 시스템을 인증할 수 있는 자격 증명을 제공하십시오.</block>
   <block id="a1a55503b2e2620707db2868ccc2fe24" category="doc">NetApp Workload Factory 관련 도움말 보기</block>
   <block id="1d85daa8d058598d6553a1e930e88b37" category="doc">NetApp Workload Factory의 사용자 지정 대시보드에 대해 알아보십시오.</block>
   <block id="4d29eb8c304c032e0b8ec00fb7e0ae46" category="summary">Workload Factory 링크는 Workload Factory 계정과 하나 이상의 FSx for ONTAP 파일 시스템 간의 신뢰 관계 및 연결을 생성합니다.</block>
   <block id="19ecacf22bc9ac252b9476a0a17ca657" category="doc">NetApp Workload Factory 링크에 대해 알아보기</block>
-  <block id="87251eaee5bfd306ceab7bcacfbf47f6" category="paragraph">NetApp Workload Factory 링크는 Workload Factory 계정과 하나 이상의 FSx for ONTAP 파일 시스템 간의 신뢰 관계 및 연결을 생성합니다. 이를 통해 Amazon FSx for ONTAP API를 통해 사용할 수 없는 특정 파일 시스템 기능을 ONTAP REST API 호출을 통해 직접 모니터링하고 관리할 수 있습니다.</block>
   <block id="65050310e57f3790fef3c72eb48d33fe" category="section-title">링크가 유익한 이유</block>
-  <block id="8db5475a47ce008ca4a3d502a243007d" category="paragraph">링크는 Workload Factory가 Amazon FSx for ONTAP API를 통해 기본적으로 제공되지 않는 작업을 수행할 수 있도록 해주기 때문에 유용합니다. 링크를 통해 고급 ONTAP 기능과 자동화를 활용하여 FSx for ONTAP 파일 시스템 관리를 향상시킬 수 있습니다.</block>
-  <block id="abca8c391b472ef4e80c6577b5d5eb2a" category="paragraph">링크 사용의 이점은 다음과 같습니다.</block>
-  <block id="bf5b08a19bccddd5697b54218eb442dd" category="list-text">이 링크를 통해 NetApp Console은 ONTAP 명령을 FSx for ONTAP 파일 시스템으로 직접 전송할 수 있으므로 AWS에서 기본적으로 제공하는 기능 이상의 고급 ONTAP 기능을 활용할 수 있습니다.</block>
-  <block id="92d3d2d26bd62a6b2959d23585ef12a2" category="list-text">Links는 AWS Lambda를 활용하여 이벤트에 대한 응답으로 코드를 실행합니다. 이러한 서버리스 접근 방식을 통해 VPC 내에서 실행되는 인스턴스에 대한 의존성을 제거할 수 있습니다.</block>
   <block id="87684df341e5a7d9f280a7bdf2048a6e" category="section-title">링크 작동 방식</block>
-  <block id="5abd3a6ae198e27e4c8402463411560f" category="paragraph">링크는 AWS Lambda를 활용합니다. Lambda는 이벤트에 응답하여 코드를 실행하고 해당 코드에 필요한 컴퓨팅 리소스를 자동으로 관리합니다. 사용자가 생성하는 링크는 NetApp 계정의 일부이며 AWS 계정과 연결됩니다.</block>
-  <block id="e721a1904dd1a2a54d259deb8d176230" category="paragraph">링크를 생성한 후에는 하나 또는 여러 개의 FSx for ONTAP 파일 시스템과 연결할 수 있습니다. 각 파일 시스템은 동일한 NetApp 계정 내에서 하나의 링크에만 연결할 수 있습니다. NetApp 계정이 여러 개인 경우, 하나의 파일 시스템을 다른 NetApp 계정의 추가 링크와 연결할 수 있습니다.</block>
-  <block id="0d369015d5a60606bb8b6330f6c1030f" category="paragraph">Workload Factory의 스토리지 워크로드에서 링크를 생성하고 연결합니다.</block>
-  <block id="7869cf138befae7f7af03581af782724" category="paragraph">Workload Factory 자격 증명 서비스에 저장된 자격 증명 또는 AWS Secrets Manager에 저장된 자격 증명을 사용하여 링크를 인증할 수 있습니다. Workload Factory는 인증 모드 변경을 지원하지 않습니다.</block>
-  <block id="81fccfd8b7cc4d87c0978527048afe60" category="paragraph">GovCloud 계정에 대한 링크 연결이 지원됩니다. Workload Factory는 GovCloud 인증 키를 사용하여 GovCloud 승인 메커니즘을 통해 FSx for ONTAP 작업에 안전하고 에이전트 없이 액세스할 수 있도록 합니다.</block>
   <block id="66096c22a6220952b7aef731ef78c167" category="section-title">비용</block>
-  <block id="2ec62661c871c6dda5bcd49be8cea521" category="paragraph">Lambda가 수행하는 모든 트랜잭션에는 요금이 부과됩니다. Lambda는 두 시스템 간의 프록시 역할을 하므로, Lambda가 파일 시스템의 ONTAP REST API에 요청을 보낼 때와 Workload Factory에 응답을 보낼 때 요금이 발생합니다.</block>
   <block id="0ab8cd7f04804af6d53be93ef7bd5345" category="inline-link-macro">AWS Lambda 사용과 관련된 비용에 대해 자세히 알아보십시오.</block>
   <block id="70f0040e444997fbb4beeeae8bd03d34" category="paragraph"><block ref="70f0040e444997fbb4beeeae8bd03d34" category="inline-link-macro-rx"></block></block>
   <block id="8cd69d367e2dbdfca9ec0b55ba13baec" category="section-title">링크가 필요한 경우</block>
@@ -1765,9 +1731,6 @@
   <block id="0ff428418a3d64cc69a6ee68906a8959" category="list-text">사용자 지정 보호 SLA를 위한 스냅샷 정책 생성 및 관리</block>
   <block id="c92f4938531f7fd55dc831a93892d29a" category="list-text">자동 용량 관리를 위한 Inode 관리 기능 향상</block>
   <block id="3b5c7e283e0b752d51311178d3fa06f1" category="list-text">탄력적 확장을 위한 볼륨 자동 증가</block>
-  <block id="6cdde78d80d6fbbd8f3706a9bcac599e" category="list-text">즉각적인 인플레이스 데이터 클로닝을 위한 클론 생성 및 관리</block>
-  <block id="7cacd07dfdd5c4feadcbf23d19f9972d" category="list-text">ONTAP 버전 등 ONTAP에서 직접 추가 메트릭 표시</block>
-  <block id="f22e542eda471e2702ed07136761fd6c" category="list-text">스토리지 VM 및 클러스터 LIF의 역할, 엔드포인트, 노드, IP 주소 및 상태를 포함한 세부 정보 표시</block>
   <block id="526aa50fb911c91291e959f7543639b0" category="doc">NetApp Workload Factory에서 사용자 지정 대시보드 관리</block>
   <block id="dbc831d32bec483a9698bd8ffbae773b" category="doc">NetApp Workload Factory에서 AI 기능 관리</block>
   <block id="a1212a4e5f083322acc45c56b9938112" category="summary">NetApp Workload Factory에서 계정과 연결된 링크를 확인하고, 링크 인증에 사용되는 암호를 업데이트하고, 링크를 제거할 수 있습니다.</block>
@@ -1934,7 +1897,6 @@
   <block id="ba309604a791da2fbf6b620fc085c387" category="paragraph">두 옵션 모두 답변을 간결하게 유지하기 위해 기본적으로 비활성화되어 있습니다. 더 자세한 정보가 필요하거나 에이전트 동작 문제를 해결할 때 활성화하세요.</block>
   <block id="cd9b6d5e3d6f46f09890d134dcd76b6f" category="list-text">*에이전트 설정* 페이지에서 *상세 수준* 섹션으로 이동합니다.</block>
   <block id="5af9190832e86a39b32955d77e972b2e" category="list-text">활성화할 상세 표시 옵션을 선택합니다.</block>
-  <block id="17f306dd010c4f9182635b5f5e336fa1" category="paragraph">Workload Factory에는 Ask Me, AI 에이전트, 맞춤형 대시보드, 규칙 빌더, EMS, 데이터베이스 로그 및 지연 시간 분석기 등 사용자 경험을 향상시키는 여러 AI 기반 기능이 포함되어 있습니다.</block>
   <block id="cbdbc1bacc2d0ff55d93219e225f857a" category="list-text">모든 AI 기능을 비활성화합니다. 사용자는 더 이상 Ask Me, AI 에이전트, 분석기, 사용자 지정 대시보드, 규칙 빌더 또는 기타 AI 기반 툴을 사용할 수 없습니다.</block>
   <block id="c04236280596e42d063458cddb934506" category="list-text">AI 에이전트</block>
   <block id="3189c2a21a0d40fdf4391d22fec8b33c" category="inline-link-macro">AI 에이전트에 대해 알아보기</block>
@@ -1991,7 +1953,6 @@
   <block id="fdb1959aef23285e43fe2cdcd4f28fee" category="paragraph">Workload Factory에서 AI 기능에 대한 액세스를 제어합니다. AI 기능을 비활성화하거나 NetApp 또는 조직에서 관리하는 AWS Bedrock을 사용할 수 있습니다.</block>
   <block id="6f5403c75b81b8b52cd43cae97fcf772" category="list-text">고객 관리형 Bedrock</block>
   <block id="c18ad30e2ef4050c256483f9a51ad2de" category="list-text">자체 AWS Bedrock 구성을 사용하십시오.</block>
-  <block id="edf60b9bc6b08bdb2aa52c67c9ff0924" category="list-text">최상의 결과를 얻으려면 NetApp은 Amazon Bedrock 구성에 Anthropic Claude Sonnet 4.5 또는 4.6을 사용할 것을 권장합니다.</block>
   <block id="4580e55cbed2076f7b001c4793810627" category="list-text">고객 관리형 Bedrock을 사용하는 경우 Workload Factory IAM 역할에 연결된 자격 증명에 대한 AWS 정책을 업데이트하십시오.</block>
   <block id="42f8e0cc53973b95fb8c5ab1b1940d45" category="admonition">Workload Factory IAM 역할에 연결된 자격 증명에 필요한 권한을 AWS 정책에 추가합니다.</block>
   <block id="d8180f5e900b1f6f9e24a34bcc5df784" category="list-text">메뉴에서 *관리* &gt; *설정* &gt; *AI 툴*을 선택합니다.</block>
@@ -2334,4 +2295,61 @@
   <block id="0a5a55ef86ce8d6a99addaac01429ff1" category="cell">파일 시스템 삭제 시 보안 그룹 제거</block>
   <block id="ce2e385c56a5fe4ee43ddce918ace3d0" category="cell">고아 보안 그룹</block>
   <block id="129816675b3df3f0fe475cfb20d8f666" category="paragraph">리소스 범위: 보안 그룹 수정 작업(권한 부여, 취소, 삭제)은 태그가 지정된 리소스로 제한됩니다<block ref="ca26362c93e15a413626a4bafd6cc62f" prefix=" " category="inline-code"></block>.</block>
+  <block id="32ea69e1c229fe634c8cd5413fd6dd41" category="paragraph">NetApp Workload Factory 링크는 Workload Factory 계정과 하나 이상의 FSx for ONTAP 파일 시스템 간의 신뢰 관계 및 연결을 생성합니다. 링크를 통해 Amazon FSx for ONTAP API에서는 사용할 수 없는 특정 파일 시스템 기능을 ONTAP REST API 호출을 통해 직접 모니터링하고 관리할 수 있습니다.</block>
+  <block id="4a4d678331ad42aa31e86f143928ea2a" category="paragraph">링크를 통해 Workload Factory는 Amazon FSx for ONTAP API에서 기본적으로 제공되지 않는 작업을 수행할 수 있습니다. 링크는 고급 ONTAP 기능 및 자동화를 지원하여 FSx for ONTAP 파일 시스템 관리를 향상시킵니다.</block>
+  <block id="892b610241e0c4cfc8b948322efa605b" category="paragraph">링크는 다음과 같은 이점을 제공합니다:</block>
+  <block id="a54803826a44578c0f96da6069ba8cf8" category="list-text">링크를 통해 NetApp 콘솔은 ONTAP 명령을 FSx for ONTAP 파일 시스템으로 직접 전송할 수 있으므로 AWS에서 기본적으로 제공하는 기능 이상의 고급 ONTAP 기능을 제공합니다.</block>
+  <block id="55b0a168e75024b6fbeba5b4ef1ee445" category="list-text">링크는 AWS Lambda를 사용하여 이벤트에 대한 응답으로 코드를 실행합니다. 이러한 서버리스 접근 방식을 통해 VPC에서 실행되는 인스턴스에 대한 의존성을 제거할 수 있습니다.</block>
+  <block id="c9ea7d6d61584d4cb7bdc316ea95efb8" category="paragraph">링크는 AWS Lambda를 사용합니다. Lambda는 이벤트에 응답하여 코드를 실행하고 해당 코드에 필요한 컴퓨팅 리소스를 자동으로 관리합니다. 사용자가 생성하는 링크는 NetApp 계정의 일부이며 AWS 계정과 연결됩니다.</block>
+  <block id="0498a4deaac1bfa1a8eca083bb273cb5" category="paragraph">링크를 생성한 후에는 하나 이상의 FSx for ONTAP 파일 시스템과 연결할 수 있습니다. 이미 연결된 파일 시스템이 있는 링크라도 한 번의 작업으로 여러 파일 시스템을 선택하여 새 링크 또는 기존 링크에 연결할 수 있습니다. 각 파일 시스템은 동일한 NetApp 계정 내에서 하나의 링크에만 연결할 수 있습니다. NetApp 계정이 여러 개인 경우, 하나의 파일 시스템을 다른 NetApp 계정의 추가 링크와 연결할 수 있습니다.</block>
+  <block id="03a7e3559bc6f60c8edc42fff65f32ae" category="paragraph">Workload Factory의 관리 메뉴에 있는 링크 페이지에서 링크를 생성하고 연결할 수 있습니다.</block>
+  <block id="20f2906216b54d7f14a3f0373b175b96" category="paragraph">Workload Factory 자격 증명 서비스 또는 AWS Secrets Manager에 저장된 자격 증명을 사용하여 링크를 인증할 수 있습니다. Workload Factory는 인증 모드 변경을 지원하지 않습니다.</block>
+  <block id="e85278ee868fc4ed23c0f3d273e30c13" category="paragraph">Workload Factory는 GovCloud 계정에 대한 링크 연결을 지원합니다. Workload Factory는 GovCloud 인증 키를 사용하여 GovCloud 승인 메커니즘을 통해 ONTAP 운영을 위한 FSx에 안전하고 에이전트 없이 액세스할 수 있도록 합니다.</block>
+  <block id="d87666562d5c54b0e6dd998e6ca8a4b4" category="paragraph">Lambda가 수행하는 각 트랜잭션에는 요금이 부과됩니다. Lambda는 Workload Factory와 파일 시스템 간의 프록시 역할을 하므로, Lambda가 파일 시스템의 ONTAP REST API에 요청을 보낼 때와 Workload Factory로 응답을 다시 보낼 때 요금이 부과됩니다.</block>
+  <block id="bdfe990b60cfde601a5dd9e5f563624a" category="list-text">즉각적인 현재 위치 데이터 클로닝을 위한 클론 생성 및 관리</block>
+  <block id="fe7955c813bcb285d155186f5202f3f2" category="list-text">ONTAP 버전 등 ONTAP에서 직접 가져온 추가 메트릭</block>
+  <block id="8a77fa4e384bb6aadd9db133c6c3d1b4" category="list-text">역할, 엔드포인트, 노드, IP 주소, 상태 등 스토리지 VM 및 클러스터 LIF 세부 정보</block>
+  <block id="81a9f96e5c919c4cddd5e8baf33bc31f" category="doc">사용자 지정 대시보드 제목 및 설명 편집</block>
+  <block id="e2c2437b93fb3b379ae799b9c5ec87b7" category="paragraph">사용자 지정 대시보드의 제목과 설명을 대시보드 카탈로그 또는 대시보드 보기에서 편집하여 대시보드 변경 시에도 정확하게 유지할 수 있습니다. 두 필드 모두 필수 항목이며, 두 개의 대시보드가 동일한 제목을 가질 수 있습니다.</block>
+  <block id="d030448981400ac2939566a8b11f10ec" category="inline-link-macro">사용자 지정 대시보드를 관리하는 방법을 알아보세요</block>
+  <block id="a0df1d3fd3bf97547f178fc3a2c15747" category="paragraph"><block ref="a0df1d3fd3bf97547f178fc3a2c15747" category="inline-link-macro-rx"></block></block>
+  <block id="e84199af3f0a22cf508c7275319c9d81" category="section-title">여러 FSx for ONTAP 파일 시스템을 링크에 연결</block>
+  <block id="9618a351b6032a7e1eee8e331d0dc5d5" category="paragraph">이제 각 파일 시스템에 대해 연결을 반복할 필요 없이 하나의 워크플로에서 여러 FSx for ONTAP 파일 시스템을 새 링크 또는 기존 링크에 연결할 수 있습니다. 각 파일 시스템에 대해 ONTAP 자격 증명을 입력하거나 여러 파일 시스템에 동일한 자격 증명을 적용하여 링크를 인증할 수 있습니다.</block>
+  <block id="cdad6ce692e2082641da7e7892d7c476" category="inline-link-macro">FSx for ONTAP 파일 시스템에 링크를 연결하는 방법을 알아보십시오.</block>
+  <block id="f2cb80592d2645e80d96ee47d68c03e3" category="paragraph"><block ref="f2cb80592d2645e80d96ee47d68c03e3" category="inline-link-macro-rx"></block></block>
+  <block id="63cf639eb86d6ae71550aeb0af119206" category="summary">Lambda 링크를 생성하고, FSx for ONTAP 파일 시스템과 연결한 다음, 링크를 인증하여 고급 ONTAP 관리를 위한 Workload Factory 계정을 연결합니다.</block>
+  <block id="d1c370c383fb9e0cdae200720c1e4ef6" category="doc">Lambda 링크를 사용하여 Workload Factory를 FSx for ONTAP에 연결합니다.</block>
+  <block id="6ad3a9ce1b2d31d12a42b538f06dfc15" category="paragraph">링크에는 인증이 필요합니다. Workload Factory 자격 증명 서비스 또는 AWS Secrets Manager에 저장된 자격 증명을 사용하여 링크를 인증할 수 있습니다. 링크당 하나의 인증 방법만 지원됩니다. 예를 들어 AWS Secrets Manager로 링크 인증을 선택한 경우 나중에 인증 방법을 변경할 수 없습니다.</block>
+  <block id="6464dd718aff688caf47a43c871dc070" category="paragraph">이 워크플로에서 링크를 자동으로 또는 수동으로 생성할 수 있습니다. AWS GovCloud 계정이 있는 경우 새 링크를 수동으로 생성해야 합니다.</block>
+  <block id="80b8fa034ed3270b5896c28e41c000ec" category="list-text">자동으로: Workload Factory를 통해 자동 등록되는 링크를 생성합니다. 자동으로 생성된 링크에는 Workload Factory 자동화를 위한 토큰이 필요합니다. CloudFormation 코드는 수명이 짧으며 최대 6시간 동안 유효합니다.</block>
+  <block id="e91d8452e022e9475ade428f71cafa7d" category="list-text">수동: Codebox에서 CloudFormation 또는 Terraform을 사용하여 수동 등록으로 링크를 생성합니다. 코드가 유지되어 작업을 완료하는 데 더 많은 시간을 확보할 수 있습니다. 이 옵션은 링크 생성을 완료하는 데 필요한 권한을 먼저 부여해야 할 수 있는 Security 및 DevOps 등과 같은 팀과 작업할 때 유용합니다.</block>
+  <block id="bac155d54577af5958e3aae28c7a8aa6" category="list-text">어떤 링크 생성 옵션을 사용할지 결정하세요.</block>
+  <block id="b69d4d7c7d904e15073eecc8fc55c671" category="list-text">Workload Factory에는 최소 하나 이상의 FSx for ONTAP 파일 시스템이 필요합니다. FSx for ONTAP 파일 시스템을 탐색하려면 FSx for ONTAP 인스턴스에 대한 권한이 있는 AWS 계정과 스토리지 관리에 대한 _보기, 계획 및 분석_ 권한이 있는 <block ref="a253a365fdf90416889360c06d5b56a2" category="inline-link-macro-rx"></block>가 있어야 합니다.</block>
+  <block id="9b65620a4612f716c396d78c03eeadb9" category="list-text">*스택 생성*을 선택한 다음 *계속*을 선택합니다.</block>
+  <block id="bdf4fb4f25e2953da6341f057d36cec0" category="list-text">Workload Factory 인터페이스로 돌아갑니다. 이 링크는 FSx for ONTAP 파일 시스템과 연결되어 있습니다.</block>
+  <block id="226e9fdf0775b0c461d68a6b007707c2" category="paragraph">Codebox의 두 가지 IaC(Infrastructure-as-Code) 툴인 CloudFormation 또는 Terraform을 사용하여 링크를 생성할 수 있습니다. AWS CloudFormation에서 링크의 ARN을 추출하여 Workload Factory 콘솔에 입력합니다. Workload Factory가 수동으로 링크를 등록합니다.</block>
+  <block id="6095de82ee2460a908bdcc5bfde1912d" category="list-text">*링크 등록*: CloudFormation 또는 Terraform을 선택한 다음, 안내에 따라 링크를 등록하십시오.</block>
+  <block id="537f362959c97eeae0de132f84d6f3a4" category="list-text">링크 페이지에서 *링크 생성 및 연결*을 선택합니다.</block>
+  <block id="99a735671b1f5f11fb7356c491c9fe5e" category="list-text">링크 연결 대화 상자에서 3단계 중 1단계에 대해 다음을 제공하십시오:</block>
+  <block id="ac70f77dfadaae1c53eca707ee39fa43" category="list-text">*AWS 계정*: 링크를 연결할 AWS 계정을 선택하세요.</block>
+  <block id="cc4fd060592c7f8b84b1124d9f144e9f" category="list-text">*지역*: 링크에 대한 지역을 선택합니다.</block>
+  <block id="03871fca9384aa4d57fbc18cd7f18ed6" category="list-text">*VPC*: 링크를 연결할 VPC를 선택하세요.</block>
+  <block id="288f41578f50877b0ecfba67b525ff8c" category="list-text">*FSx for ONTAP 파일 시스템*: 링크와 연결할 파일 시스템을 하나 이상 선택하십시오.</block>
+  <block id="7c37a5c292d2c11f3916e24a93e93035" category="list-text">3단계 중 2단계로 이동하려면 *계속*을 선택하세요.</block>
+  <block id="20b7a7edd1403029949573b59cfe19bd" category="list-text">3단계 중 2단계에 대해 다음 정보를 제공하십시오:</block>
+  <block id="72885bfdaf0bf889a722c14a535c36b9" category="list-text">*기존 링크 연결*을 선택하세요.</block>
+  <block id="6c4a383e4cafa6058c71c42988771439" category="list-text">*링크 이름*: 링크를 선택하세요.</block>
+  <block id="dcd2960e88e14e0e1ccee6775e209177" category="list-text">3단계 중 3단계로 진행하려면 *계속*을 선택하세요.</block>
+  <block id="d1378c48d939210602be869a2ccd9177" category="list-text">인증 모드를 선택하십시오. 각 파일 시스템에 대한 인증 모드 세부 정보를 입력하십시오.</block>
+  <block id="d91da6e1a5a3d154af719fb3020a3b21" category="list-text">*Workload Factory*: 비밀번호를 두 번 입력하세요.</block>
+  <block id="f0d1286b5131549500afbbd8e1e44773" category="list-text">*AWS Secrets Manager*: 시크릿 ARN을 입력하십시오.</block>
+  <block id="1054e7cee5045661c2dae3afe8f146e4" category="list-text">*Authenticate*를 선택합니다.</block>
+  <block id="c28ad881b4f0dbf4d9e80b7c77a541a6" category="paragraph">이 링크는 FSx for ONTAP 파일 시스템과 연결되어 있습니다. 고급 ONTAP 작업을 수행할 수 있습니다.</block>
+  <block id="6ef7b946ec697d64cc3d52c185a8c851" category="paragraph">*해결 방법*: AWS Secrets Manager에서 FSx for ONTAP 파일 시스템을 인증할 수 있는 자격 증명을 제공하십시오.</block>
+  <block id="4a9f7350b8d8500b00182c8cc25bdd54" category="paragraph">Workload Factory에는 Ask Me, AI 에이전트, 사용자 지정 대시보드, 사용자 지정 규칙, EMS, 데이터베이스 로그 및 지연 시간 분석기 등 사용자 경험을 향상시키는 여러 AI 기반 기능이 포함되어 있습니다.</block>
+  <block id="6347580b91437dcd5e409f814f3c41b2" category="list-text">최상의 결과를 얻으려면 NetApp은 Amazon Bedrock 구성에 최신 Anthropic Claude Sonnet 모델을 사용할 것을 권장합니다.</block>
+  <block id="775e9862761f60679819314144292794" category="summary">클라우드 공급자 자격 증명 및 Codebox 업데이트를 포함하여 NetApp Workload Factory 관리의 새로운 기능과 개선 사항을 검토하십시오.</block>
+  <block id="da7b2da140d9757be76296d994af442d" category="doc">NetApp Workload Factory 관리의 새로운 기능</block>
+  <block id="f29eac2b12d8a9a2befbbe2675f2fa0f" category="paragraph">클라우드 공급자 자격 증명 및 Codebox 등 NetApp Workload Factory의 새롭고 향상된 관리 기능에 대해 알아보고, Workload Factory를 설정하고 관리할 때 새로운 기능을 활용해 보십시오.</block>
+  <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">2026년 11월 26일</block>
 </blocks>
