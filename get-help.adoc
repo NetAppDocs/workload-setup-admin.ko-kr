@@ -7,7 +7,7 @@ summary: 'NetApp 다양한 방법으로 Workload Factory에 대한 지원을 제
 = NetApp Workload Factory 관련 도움말 보기
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/workload-family/media/
 
 
 [role="lead"]
@@ -81,7 +81,7 @@ Workload Factory 커뮤니티에 가입하여 진행 중인 토론을 팔로우�
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-create-case.png["NetApp Support로 케이스를 생성할 수 있는 케이스 생성 양식 스크린샷"]
+image:screenshot-create-case.png["NetApp Support로 케이스를 생성할 수 있는 케이스 생성 양식 스크린샷"]
 
 
 
@@ -141,19 +141,19 @@ NetApp 콘솔에서 활성 및 해결된 지원 사례를 직접 보고 관리�
 ** 조직의 케이스 * 에서 * 보기 * 를 선택하여 회사와 관련된 모든 케이스를 봅니다.
 ** 정확한 날짜 범위를 선택하거나 다른 기간을 선택하여 날짜 범위를 수정합니다.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-date-range.png["케이스 관리 페이지의 표 위에 있는 옵션 스크린샷으로 정확한 날짜 범위 또는 최근 7일, 30일 또는 3개월을 선택할 수 있습니다."]
+image:screenshot-case-management-date-range.png["케이스 관리 페이지의 표 위에 있는 옵션 스크린샷으로 정확한 날짜 범위 또는 최근 7일, 30일 또는 3개월을 선택할 수 있습니다."]
 
 ** 열의 내용을 필터링합니다.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-filter.png["활성 또는 종료와 같은 특정 상태와 일치하는 케이스를 필터링할 수 있는 상태 열의 필터 옵션 스크린샷"]
+image:screenshot-case-management-filter.png["활성 또는 종료와 같은 특정 상태와 일치하는 케이스를 필터링할 수 있는 상태 열의 필터 옵션 스크린샷"]
 
-** 표시할 열을 선택한 다음 선택하여 테이블에 표시되는 열을 변경합니다 image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/icon-table-columns.png["테이블에 나타나는 더하기 아이콘입니다"] .
+** image:icon-table-columns.png["테이블에 나타나는 더하기 아이콘입니다"]를 선택한 다음 표시할 열을 선택하여 표에 표시되는 열을 변경합니다.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-columns.png["표에 표시할 수 있는 열을 보여 주는 스크린샷"]
+image:screenshot-case-management-columns.png["표에 표시할 수 있는 열을 보여 주는 스크린샷"]
 
 
 
-. 사용 가능한 옵션 중 하나를 선택하고 선택하여 기존 케이스를 image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/icon-table-action.png["표의 마지막 열에 세 개의 점이 있는 아이콘"] 관리합니다.
+. image:icon-table-action.png["표의 마지막 열에 세 개의 점이 있는 아이콘"]를 선택하고 사용 가능한 옵션 중 하나를 선택하여 기존 케이스를 관리합니다.
 +
 ** * 사례 보기 *: 특정 케이스에 대한 전체 세부 정보를 봅니다.
 ** * 케이스 메모 업데이트 *: 문제에 대한 추가 세부 정보를 제공하거나 * 파일 업로드 * 를 선택하여 최대 5개의 파일을 첨부할 수 있습니다.
@@ -164,6 +164,6 @@ image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/sc
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-actions.png["표의 마지막 열에서 메뉴를 선택한 후 수행할 수 있는 작업을 보여 주는 스크린샷"]
+image:screenshot-case-management-actions.png["표의 마지막 열에서 메뉴를 선택한 후 수행할 수 있는 작업을 보여 주는 스크린샷"]
 
 
